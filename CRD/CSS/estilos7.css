@@ -1,0 +1,130 @@
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        background: linear-gradient(to bottom, #fff4e5, #ffe0b3);
+    }
+    header {
+        background: linear-gradient(to right, #ff5722, #ff9800);
+        color: white;
+        padding: 25px 0;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    header h1 {
+        margin: 0;
+        font-size: 2.5em;
+        letter-spacing: 2px;
+    }
+    nav {
+        background-color: #ff7043;
+        display: flex;
+        justify-content: center;
+        padding: 15px 0;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 20px;
+        font-weight: bold;
+        transition: transform 0.3s;
+    }
+    nav a:hover {
+        transform: scale(1.1);
+    }
+    .menu-section {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .menu-section h2 {
+        text-align: center;
+        font-size: 2em;
+        margin-bottom: 30px;
+        color: #ff5722;
+    }
+    .item {
+        display: flex;
+        align-items: center;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        margin-bottom: 25px;
+        overflow: hidden;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+    }
+    .item img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+    }
+    .item-details {
+        padding: 15px 25px;
+        flex: 1;
+    }
+    .item-details h3 {
+        margin: 0 0 10px 0;
+        color: #ff5722;
+    }
+    .item-details p {
+        margin: 5px 0;
+        color: #555;
+    }
+    .item button {
+        padding: 12px 20px;
+        background: #ff9800;
+        color: white;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background 0.3s, transform 0.3s;
+    }
+    .item button:hover {
+        background: #ff6f00;
+        transform: scale(1.05);
+    }
+    footer {
+        background: #333;
+        color: white;
+        padding: 30px 20px;
+        text-align: center;
+    }
+    #carrito {
+        position: fixed;
+        top: 80px;
+        right: 20px;
+        width: 300px;
+        background: white;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        padding: 20px;
+        max-height: 70%;
+        overflow-y: auto;
+        display: none;
+    }
+    #carrito h3 {
+        text-align: center;
+        color: #ff5722;
+        margin-bottom: 15px;
+    }
+    #carrito ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    #carrito li {
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+        display: flex;
+        justify-content: space-between;
+    }
+    #carrito button {
+        margin-top: 15px;
+        width: 100%;
+        background: #ff5722;
+    }

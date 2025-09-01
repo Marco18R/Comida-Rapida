@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="CSS/estilos9.css">
+ <script src="JS/script(Chinawok).js" defer></script>
+  <title>Chinawok - Menú Gourmet</title>
+</head>
+<body>
+  <header>🥢 <span style="color:#ffd1c1; font-size:56px; text-shadow: 3px 3px 15px #ff6f61;">Chinawok</span> Gourmet</header>
+
+  <button id="toggleCarrito">🛒 Carrito</button>
+<button onclick="finalizarCompra()" style="width:100%; background:#ff2e2e; color:white; padding:12px; border:none; border-radius:10px; margin-top:15px; cursor:pointer;">
+  Finalizar Compra 🛒
+</button>
+
+  <!-- Carrito -->
+  <div id="carrito">
+    <h2>🛒 Tu Carrito</h2>
+    <ul id="listaCarrito"></ul>
+    <p id="total">Total: S/ 0.00</p>
+    <div class="pago">
+      <h2>Método de Pago</h2>
+      <div class="metodos">
+        <div class="metodo"><img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Tarjeta"><p>Tarjeta</p></div>
+        <div class="metodo"><img src="https://ohhsorpresa.pe/wp-content/uploads/2021/02/icono-yape-plin.jpg" alt="Yape"><p>Yape/Plin</p></div>
+        <div class="metodo"><img src="https://cdn-icons-png.flaticon.com/512/1028/1028137.png" alt="Efectivo"><p>Efectivo</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menú de 10+ platos -->
+    <section class="menu">
+    <!-- Platos nuevos -->
+    <div class="card">
+      <img src="https://polloseldorado.co/wp-content/uploads/2023/02/Imagen-1-1024x536.jpg" alt="Pollo Teriyaki">
+      <div class="card-content">
+        <h3>Pollo Teriyaki</h3>
+        <p class="price">S/ 22.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Pollo Teriyaki', 22)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cdn0.recetasgratis.net/es/posts/0/3/3/wantan_relleno_de_pollo_58330_orig.jpg" alt="Wantán de Pollo">
+      <div class="card-content">
+        <h3>Wantán de Pollo</h3>
+        <p class="price">S/ 14.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Wantán de Pollo', 14)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cocineroperu.com/wp-content/uploads/2018/07/sopa-wantan-1.png" alt="Sopa Wantán">
+      <div class="card-content">
+        <h3>Sopa Wantán</h3>
+        <p class="price">S/ 13.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Sopa Wantán', 13)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.cocinista.es/download/bancorecursos/recetas/receta-arroz-frito-tres-delicias-2.jpg" alt="Arroz Tres Delicias">
+      <div class="card-content">
+        <h3>Arroz Tres Delicias</h3>
+        <p class="price">S/ 17.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Arroz Tres Delicias', 17)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.lavanguardia.com/files/og_thumbnail/uploads/2022/11/22/637ce8402cb00.jpeg" alt="Pollo Satay">
+      <div class="card-content">
+        <h3>Pollo Satay</h3>
+        <p class="price">S/ 21.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Pollo Satay', 21)">Agregar</button>
+      </div>
+    </div>
+
+    <!-- Nuevos platos extra -->
+    <div class="card">
+      <img src="https://www.laylita.com/recetas/wp-content/uploads/2022/12/Arroz-chaufa-peruano-receta.jpg" alt="Arroz Chaufa Especial">
+      <div class="card-content">
+        <h3>Arroz Chaufa Especial</h3>
+        <p class="price">S/ 23.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Arroz Chaufa Especial', 23)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://tofuu.getjusto.com/orioneat-local/resized2/ZbYJ98fgdnywzzb9M-2400-x.webp" alt="Tallarín Especial">
+      <div class="card-content">
+        <h3>Tallarín Especial</h3>
+        <p class="price">S/ 25.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Tallarín Especial', 25)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.hola.com/horizon/landscape/cc423352d2a9-pollo-curry-adobe-t.jpg" alt="Pollo al Curry">
+      <div class="card-content">
+        <h3>Pollo al Curry</h3>
+        <p class="price">S/ 22.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Pollo al Curry', 22)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.orientalmarket.es/recetas/wp-content/uploads/2022/04/receta-wonton.png" alt="Wantán de Cerdo">
+      <div class="card-content">
+        <h3>Wantán de Cerdo</h3>
+        <p class="price">S/ 15.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Wantán de Cerdo', 15)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.cocinavital.mx/wp-content/uploads/2018/02/sopa-de-mariscos.jpg" alt="Sopa de Mariscos">
+      <div class="card-content">
+        <h3>Sopa de Mariscos</h3>
+        <p class="price">S/ 24.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Sopa de Mariscos', 24)">Agregar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menú -->
+  <section class="menu">
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST_FABNDCxnSDZbKp0a9coSuIILCaiOhkY8A&s" alt="Chow Mein">
+      <div class="card-content">
+        <h3>Chow Mein</h3>
+        <p class="price">S/ 18.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Chow Mein', 18)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.annarecetasfaciles.com/files/arroz-chaufa-1-scaled.jpg" alt="Arroz Chaufa">
+      <div class="card-content">
+        <h3>Arroz Chaufa</h3>
+        <p class="price">S/ 16.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Arroz Chaufa', 16)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://chifadukang.com/wp-content/uploads/2024/10/como-hacer-wantan-frito.jpg" alt="Wantán Frito">
+      <div class="card-content">
+        <h3>Wantán Frito</h3>
+        <p class="price">S/ 12.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Wantán Frito', 12)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://cheforopeza.com.mx/wp-content/uploads/2017/11/pollo-agridulce-1024x576.jpg" alt="Pollo Agridulce">
+      <div class="card-content">
+        <h3>Pollo Agridulce</h3>
+        <p class="price">S/ 20.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Pollo Agridulce', 20)">Agregar</button>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://www.gourmet.cl/wp-content/uploads/2024/12/TALLARIN.png" alt="Tallarín Saltado">
+      <div class="card-content">
+        <h3>Tallarín Saltado</h3>
+        <p class="price">S/ 19.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Tallarín Saltado', 19)">Agregar</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    🍜 ¡Disfruta de la mejor comida china en Chinawok!
+  </footer>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Vincular el CSS externo -->
+  <link rel="stylesheet" href="CSS/estilos8.css">
+   <script src="JS/script(postres).js" defer></script>
+  <title>Menú de Postres</title>
+
+</head>
+<body>
+  <header>🍰 Menú de Postres</header>
+
+  <!-- Botón para abrir carrito -->
+  <button id="toggleCarrito">🛒 Carrito</button>
+
+  <!-- Carrito -->
+  <div id="carrito">
+    <h2>🛒 Tu Carrito</h2>
+    <ul id="listaCarrito"></ul>
+    <p id="total">Total: S/ 0.00</p>
+  </div>
+
+  <!-- Menú de postres -->
+  <section class="menu">
+    <div class="card">
+      <img src="https://7diasdesabor.com/wp-content/uploads/2021/09/1078d2b94996f8444f18ee97ecf85872c96.jpg" alt="Tarta de Fresa">
+      <div class="card-content">
+        <h3>Tarta de Fresa</h3>
+        <p class="price">S/ 12.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Tarta de Fresa', 12)">Agregar</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://cloudfront-us-east-1.images.arcpublishing.com/elespectador/BS7XK3UP25GMJO3G5IXXDXCRCE.png" alt="Brownie">
+      <div class="card-content">
+        <h3>Brownie con Helado</h3>
+        <p class="price">S/ 15.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Brownie con Helado', 15)">Agregar</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/55/3d/e4/553de408f82fb78b4721c28b4e02b2be.jpg" alt="Helado">
+      <div class="card-content">
+        <h3>Copa de Helado</h3>
+        <p class="price">S/ 10.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Copa de Helado', 10)">Agregar</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://www.recetasnestle.cl/sites/default/files/srh_recipes/6a60d55d0a1ccf2f24b4cc6b961adb5f.jpg" alt="Cheesecake">
+      <div class="card-content">
+        <h3>Cheesecake de Maracuyá</h3>
+        <p class="price">S/ 14.00</p>
+        <button class="btn" onclick="agregarAlCarrito('Cheesecake de Maracuyá', 14)">Agregar</button>
+      </div>
+    </div>
+  </section>
+  <section class="menu">
+  <div class="card">
+    <img src="https://s2.abcstatics.com/abc/sevilla/media/gurme/2023/06/22/s/tarta-de-mango-sin-horno-kwnG--1248x698@abc.jpg" alt="Tarta de mango">
+    <div class="card-content">
+      <h3>Tarta de mango</h3>
+      <p class="price">S/ 12.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Tarta de mango', 12)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://natirecetascaseras.com/wp-content/uploads/2025/05/gemini_generated_image_5f398x5f398x5f39.jpeg?w=1568" alt="Brownie">
+    <div class="card-content">
+      <h3>Brownie con fresa</h3>
+      <p class="price">S/ 15.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Brownie con fresa', 15)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.recetasnestle.com.ec/sites/default/files/srh_recipes/1e75cd7dc9091722fec4f5cae018bb9a.jpg" alt="gelatina mosaico">
+    <div class="card-content">
+      <h3>gelatina mosaico</h3>
+      <p class="price">S/ 10.00</p>
+      <button class="btn" onclick="agregarAlCarrito('gelatina mosaico', 10)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://tastesbetterfromscratch.com/wp-content/uploads/2023/10/Oreo-Cheesecake-1.jpg" alt="Cheesecake">
+    <div class="card-content">
+      <h3>Cheesecake de oreo</h3>
+      <p class="price">S/ 14.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Cheesecake de oreo', 14)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiY9NI7U86dj8eLPtXsrJDh_2mtiS4SMAcTg&s" alt="Cupcake de Chocolate">
+    <div class="card-content">
+      <h3>Cupcake de Chocolate</h3>
+      <p class="price">S/ 8.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Cupcake de Chocolate', 8)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://i.pinimg.com/736x/66/0f/54/660f5411e13dbc022c7767be6ea4a7b6.jpg" alt="Macarons">
+    <div class="card-content">
+      <h3>Macarons Franceses</h3>
+      <p class="price">S/ 20.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Macarons Franceses', 20)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1509474520651-53cf6a80536f?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8" alt="Donuts">
+    <div class="card-content">
+      <h3>Donuts Surtidos</h3>
+      <p class="price">S/ 6.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Donuts Surtidos', 6)">Agregar</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.cocinadelirante.com/800x600/filters:format(webp):quality(75)/sites/default/files/images/2020/03/como-hacer-pastel-de-chocolate-con-cerveza-y-betun.jpg" alt="Pastel de Chocolate">
+    <div class="card-content">
+      <h3>Pastel de Chocolate</h3>
+      <p class="price">S/ 18.00</p>
+      <button class="btn" onclick="agregarAlCarrito('Pastel de Chocolate', 18)">Agregar</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Métodos de Pago -->
+  <section class="pago">
+    <h2>💳 Métodos de Pago</h2>
+    <div class="metodos">
+      <div class="metodo">
+        <img src="https://cdn-icons-png.flaticon.com/512/2331/2331941.png" alt="Efectivo">
+        <p>Efectivo</p>
+      </div>
+      <div class="metodo">
+        <img src="https://cdn-icons-png.flaticon.com/512/196/196561.png" alt="Tarjeta">
+        <p>Tarjeta</p>
+      </div>
+      <div class="metodo">
+        <img src="https://marketplace.whmcs.com/product/5906/images/icon200-c9ff66d3c0795cc2ce05b92c4c7a41ee.png" alt="Yape/Plin">
+        <p>Yape / Plin</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    🍩 Endulza tu día con nuestros postres
+  </footer>
+</body>
+</html>

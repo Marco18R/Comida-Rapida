@@ -1,0 +1,121 @@
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: #fff;
+    }
+    header {
+      background: #e63946;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f1faee;
+    }
+    .menu-section {
+      padding: 40px;
+      text-align: center;
+    }
+    .menu-section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #f1faee;
+    }
+    .item {
+      background: #222;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      transition: transform 0.3s;
+    }
+    .item:hover {
+      transform: scale(1.05);
+    }
+    .item img {
+      width: 100%;
+      max-height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+    .price {
+      color: #e9c46a;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    .payments {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .payments img {
+      width: 80px;
+      height: auto;
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    iframe {
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    form {
+      max-width: 600px;
+      margin: 20px auto;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: left;
+    }
+    form label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+    form button {
+      background: #e63946;
+      color: #fff;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1em;
+    }
+    form button:hover {
+      background: #d62828;
+    }
+    footer {
+      background: #333;
+      padding: 20px;
+      text-align: center;
+      margin-top: 30px;
+    }
+    footer p {
+      margin: 5px;
+    }

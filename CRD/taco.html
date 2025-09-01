@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="CSS/estilos7.css">
+<script src="JS/script(taco).js" defer></script>
+<title>Menú Taco Bell - Elegante</title>
+</head>
+<body>
+
+<header>
+    <h1>Taco Bell</h1>
+</header>
+
+<nav>
+    <a href="#combos">Combos</a>
+    <a href="#tacos">Tacos</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#postres">Postres</a>
+    <a href="#reclamos">Libro de Reclamaciones</a>
+</nav>
+
+<div class="menu-section" id="combos">
+    <h2>Combos</h2>
+    <div class="item">
+        <img src="https://www.tacobell.co.uk/wp-content/uploads/2024/03/TB-2024-0355-Website-BannerImage-1370x650px-CheesyGorditaCrunch.jpg" alt="Combo Crunchy Taco">
+        <div class="item-details">
+            <h3>Combo Crunchy Taco</h3>
+            <p>Taco, papas fritas y bebida</p>
+            <p>Precio: S/ 15</p>
+            <button onclick="agregarAlCarrito('Combo Crunchy Taco', 15)">Comprar</button>
+        </div>
+    </div>
+    <div class="item">
+        <img src="https://tacobell.com.ph/wp-content/uploads/2024/08/TRIPLE-CHEESE_-QUESADILLA_-COMBO.png" alt="Combo Quesadilla">
+        <div class="item-details">
+            <h3>Combo Quesadilla</h3>
+            <p>Quesadilla, nachos y bebida</p>
+            <p>Precio: S/ 18</p>
+            <button onclick="agregarAlCarrito('Combo Quesadilla', 18)">Comprar</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu-section" id="tacos">
+    <h2>Tacos</h2>
+    <div class="item">
+        <img src="https://www.goodnes.com/sites/g/files/jgfbjl321/files/srh_recipes/2361b5a2f2d254cbb5471a3625a3e8a9.jpg" alt="Taco de Pollo">
+        <div class="item-details">
+            <h3>Taco de Pollo</h3>
+            <p>Delicioso taco de pollo con salsa especial</p>
+            <p>Precio: S/ 6</p>
+            <button onclick="agregarAlCarrito('Taco de Pollo', 6)">Comprar</button>
+        </div>
+    </div>
+    <div class="item">
+        <img src="https://familiakitchen.com/wp-content/uploads/2021/01/iStock-960337396-3beef-barbacoa-tacos-e1695391119564.jpg" alt="Taco de Res">
+        <div class="item-details">
+            <h3>Taco de Res</h3>
+            <p>Taco de res con queso y vegetales</p>
+            <p>Precio: S/ 7</p>
+            <button onclick="agregarAlCarrito('Taco de Res', 7)">Comprar</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu-section" id="bebidas">
+    <h2>Bebidas</h2>
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ-pB1fZR8b7JsfxAKkHuoNS57GY4FG-TORQ&s" alt="Refresco">
+        <div class="item-details">
+            <h3>Refresco</h3>
+            <p>Coca-Cola, Fanta o Sprite</p>
+            <p>Precio: S/ 4</p>
+            <button onclick="agregarAlCarrito('Refresco', 4)">Comprar</button>
+        </div>
+    </div>
+    <div class="item">
+        <img src="https://socialdrinks.pe/wp-content/uploads/2025/02/1088_cielo-2.5l.jpg" alt="Agua Mineral">
+        <div class="item-details">
+            <h3>Agua Mineral</h3>
+            <p>Botella de agua de 500ml</p>
+            <p>Precio: S/ 3</p>
+            <button onclick="agregarAlCarrito('Agua Mineral', 3)">Comprar</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu-section" id="postres">
+    <h2>Postres</h2>
+    <div class="item">
+        <img src="https://vasalsuperoalacomer.com/comer/images/notas/2023/20230912/LC-BLOG-NOTAS-02.jpg" alt="Churros">
+        <div class="item-details">
+            <h3>Churros</h3>
+            <p>Churros dulces con azúcar y canela</p>
+            <p>Precio: S/ 5</p>
+            <button onclick="agregarAlCarrito('Churros', 5)">Comprar</button>
+        </div>
+    </div>
+    <div class="item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdBW4W-3x_osH5jYgOQR69xyqjhHjE2xH1Ag&s" alt="Brownie">
+        <div class="item-details">
+            <h3>Brownie</h3>
+            <p>Brownie de chocolate con nueces</p>
+            <p>Precio: S/ 6</p>
+            <button onclick="agregarAlCarrito('Brownie', 6)">Comprar</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu-section" id="reclamos">
+    <h2>Libro de Reclamaciones</h2>
+    <form onsubmit="enviarReclamo(event)">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" required style="width: 100%; padding:8px; border-radius:8px; margin-bottom:10px;"><br>
+        <label for="reclamo">Reclamo:</label><br>
+        <textarea id="reclamo" rows="5" required style="width: 100%; padding:8px; border-radius:8px;"></textarea><br><br>
+        <button type="submit" style="padding:12px 20px; border-radius:50px; background:#ff5722; color:white; border:none; font-weight:bold;">Enviar</button>
+    </form>
+</div>
+<div class="menu-section" id="pagos">
+    <h2>Métodos de Pago</h2>
+    <div class="metodos-pago">
+        <img src="https://img.icons8.com/color/96/000000/visa.png" alt="Visa">
+        <img src="https://img.icons8.com/color/96/000000/mastercard.png" alt="MasterCard">
+        <img src="https://img.icons8.com/color/96/000000/paypal.png" alt="PayPal">
+        <img src="https://img.icons8.com/fluency/96/000000/money.png" alt="Plin">
+    </div>
+
+    <form id="formPago" onsubmit="procesarPago(event)">
+        <label for="metodo">Selecciona un método de pago:</label><br>
+        <select id="metodo" required style="width:100%; padding:10px; border-radius:8px; margin-top:10px;">
+            <option value="">-- Selecciona --</option>
+            <option value="visa">Tarjeta Visa</option>
+            <option value="mastercard">Tarjeta MasterCard</option>
+            <option value="paypal">PayPal</option>
+            <option value="plin">Plin</option>
+        </select><br><br>
+        <button type="submit" style="padding:12px 20px; border-radius:50px; background:#ff5722; color:white; border:none; font-weight:bold;">Pagar</button>
+    </form>
+</div>
+
+
+<div id="carrito">
+    <h3>Carrito de Compras</h3>
+    <ul id="listaCarrito"></ul>
+    <p id="totalCarrito"><strong>Total:</strong> S/ 0</p>
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+</div>
+
+<footer>
+    <p>© 2025 Taco Bell Perú. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

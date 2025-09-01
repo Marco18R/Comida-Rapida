@@ -1,0 +1,107 @@
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe9c6;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #d84315;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      padding: 20px;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #bf360c;
+    }
+    .precio {
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+    button {
+      background: #ff7043;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 10px;
+      border-radius: 10px;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #e64a19;
+    }
+
+    /* Métodos de pago */
+    .pago {
+      background: #fff3e0;
+      padding: 30px;
+      text-align: center;
+    }
+    .pago h2 {
+      color: #d84315;
+      margin-bottom: 20px;
+    }
+    .metodos {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .metodos img {
+      width: 80px;
+      height: auto;
+      transition: transform 0.3s;
+    }
+    .metodos img:hover {
+      transform: scale(1.1);
+    }
+
+    /* Redes sociales */
+    .redes {
+      background: #d84315;
+      color: white;
+      padding: 30px;
+      text-align: center;
+    }
+    .redes h2 {
+      margin-bottom: 20px;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .social-icons a img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: white;
+      padding: 8px;
+      transition: transform 0.3s, background 0.3s;
+    }
+    .social-icons a img:hover {
+      transform: scale(1.2);
+      background: #ffe0b2;
+    }
